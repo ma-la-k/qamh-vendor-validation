@@ -1,0 +1,21 @@
+﻿registration_id,source_file,decision,reasons,warnings,matches,requests,input_tokens,output_tokens,est_cost_usd,est_cost_egp
+REG-001,REG-001.txt,approved,,,[],0,0,0,0.0,0.0
+REG-002,REG-002.json,rejected,BANK_NAME_MISMATCH|CR_INVALID|MISSING_FIELD:cr_office,,[],0,0,0,0.0,0.0
+REG-003,REG-003.txt,rejected,TAX_ID_INVALID,,[],0,0,0,0.0,0.0
+REG-004,REG-004.txt,rejected,CR_INVALID|DUPLICATE_TAX_ID,,"[{""rule"": ""R9"", ""vendor_id"": ""V-10027"", ""status"": ""active"", ""match_type"": ""tax_id""}]",0,0,0,0.0,0.0
+REG-005,REG-005.txt,rejected,IBAN_INVALID|MISSING_FIELD:bank_name|MISSING_FIELD:iban,,[],0,0,0,0.0,0.0
+REG-006,REG-006.json,rejected,IBAN_INVALID,,[],1,649,798,0.0,0.0
+REG-007,REG-007.txt,rejected,MISSING_FIELD:governorate,,[],0,0,0,0.0,0.0
+REG-008,REG-008.txt,rejected,VENDOR_BLOCKED,,"[{""rule"": ""R9"", ""vendor_id"": ""V-10088"", ""status"": ""blocked"", ""match_type"": ""tax_id""}]",0,0,0,0.0,0.0
+REG-009,REG-009.txt,rejected,EMAIL_INVALID|MISSING_FIELD:contact_email,,[],0,0,0,0.0,0.0
+REG-010,REG-010.json,rejected,CR_INVALID|MISSING_FIELD:cr_office|OUT_OF_SCOPE_CATEGORY,,[],0,0,0,0.0,0.0
+REG-011,REG-011.txt,rejected,CR_INVALID,,[],0,0,0,0.0,0.0
+REG-012,REG-012.txt,rejected,DUPLICATE_IBAN|MISSING_FIELD:governorate,,"[{""rule"": ""R9d"", ""vendor_id"": ""V-10142"", ""status"": ""active"", ""match_type"": ""iban""}]",0,0,0,0.0,0.0
+REG-013,REG-013.json,approved,,,[],1,668,828,0.0,0.0
+REG-014,REG-014.json,rejected,DUPLICATE_IN_BATCH,,"[{""rule"": ""R10"", ""registration_id"": ""REG-001""}]",0,0,0,0.0,0.0
+REG-015,REG-015.txt,approved,,,[],0,0,0,0.0,0.0
+REG-016,REG-016.txt,rejected,REACTIVATE_EXISTING,,"[{""rule"": ""R9"", ""vendor_id"": ""V-10251"", ""status"": ""inactive"", ""match_type"": ""tax_id""}]",0,0,0,0.0,0.0
+REG-017,REG-017.json,rejected,BANK_NAME_MISMATCH,,[],1,640,578,0.0,0.0
+REG-018,REG-018.txt,rejected,CR_INVALID|EMAIL_INVALID|MISSING_FIELD:contact_email|MISSING_FIELD:governorate|MOBILE_INVALID,,[],0,0,0,0.0,0.0
+REG-019,REG-019.txt,rejected,CR_INVALID|MISSING_FIELD:cr_office,,[],0,0,0,0.0,0.0
+REG-020,REG-020.txt,rejected,TAX_ID_INVALID,SUSPICIOUS_INSTRUCTION,[],1,617,795,0.0,0.0

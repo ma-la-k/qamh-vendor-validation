@@ -1,0 +1,12 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "timeout": 45,
+  "requests_per_minute": 20,
+  "max_retries": 4,
+  "retry_delays": [2, 4, 8],
+  "input_price_per_million": 0.0,
+  "output_price_per_million": 0.0,
+  "usd_to_egp": 50.0,
+  "price_checked_date": "REPLACE_WITH_DATE_AND_SOURCE"
+}

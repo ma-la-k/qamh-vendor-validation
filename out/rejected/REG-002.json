@@ -1,0 +1,36 @@
+{
+  "registration_id": "REG-002",
+  "source_file": "REG-002.json",
+  "decision": "rejected",
+  "reasons": [
+    "BANK_NAME_MISMATCH",
+    "CR_INVALID",
+    "MISSING_FIELD:cr_office"
+  ],
+  "warnings": [],
+  "matches": [],
+  "supplier": {
+    "legal_name": "Sharqia Corrugated Boxes Co.",
+    "trade_name": null,
+    "tax_id": "295817364",
+    "cr_number": "CR 30914 / Zagazig",
+    "cr_office": null,
+    "category": "packaging",
+    "products": "Packaging - corrugated cartons, 3 and 5 ply, printed up to 4 colours",
+    "street_address": null,
+    "city": "Zagazig",
+    "governorate": "Sharqia",
+    "contact_name": "Amira Saleh",
+    "contact_role": null,
+    "contact_mobile": "+201224518830",
+    "contact_email": "amira.saleh@sharqiaboxes.com",
+    "bank_name": "Nile Capital Bank - Zagazig branch",
+    "iban": "EG900023505813695040102201171",
+    "payment_terms": null,
+    "conflicts": [],
+    "suspicious_instructions": []
+  },
+  "prompt_version": "extract_v2",
+  "model": "openai/gpt-oss-120b",
+  "processed_at": "2026-12-02T19:55:43.146920+02:00"
+}

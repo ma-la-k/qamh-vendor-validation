@@ -1,0 +1,32 @@
+{
+  "registration_id": "REG-013",
+  "source_file": "REG-013.json",
+  "decision": "approved",
+  "reasons": [],
+  "warnings": [],
+  "matches": [],
+  "supplier": {
+    "legal_name": "Al Amal Plastics Industries",
+    "trade_name": null,
+    "tax_id": "571839246",
+    "cr_number": "64220",
+    "cr_office": "Obour",
+    "category": "packaging",
+    "products": "PET and PP trays for cakes and pastries, clear lids",
+    "street_address": "Obour City, Industrial Zone, Block 13004",
+    "city": "Obour City",
+    "governorate": "Qalyubia",
+    "contact_name": "Mona Darwish",
+    "contact_role": "Sales Executive",
+    "contact_mobile": "+201019284473",
+    "contact_email": "mona.darwish@alamalplastics.com",
+    "bank_name": "Delta Commercial Bank",
+    "iban": "EG970011018319859337080986532",
+    "payment_terms": "60 days",
+    "conflicts": [],
+    "suspicious_instructions": []
+  },
+  "prompt_version": "extract_v2",
+  "model": "openai/gpt-oss-120b",
+  "processed_at": "2026-12-02T19:55:53.934822+02:00"
+}
